@@ -1,8 +1,11 @@
 ## Hi there 👋
 <br>
-I'm Afifa, learning web development based in Pakistan
-I love turning design ideas into lightning-fast, accessible interface that feels effortless
-FUN FACT: 
+I'm Afifa, learning web development based in Pakistan.
+<br>
+I love turning design ideas into lightning-fast, accessible interface that feels effortless.
+<br>
+FUN FACT:
+<br>
 . I don't like coffee or tea
 
 
