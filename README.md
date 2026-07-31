@@ -1,7 +1,7 @@
 ## Hi there 👋
 <br>
 I'm Afifa, learning web development based in Pakistan.
-<br><br>
+<br>
 I love turning design ideas into lightning-fast, accessible interface that feels effortless.
 <br><br>
 FUN FACT:
