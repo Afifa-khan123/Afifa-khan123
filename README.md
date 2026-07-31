@@ -1,6 +1,10 @@
 ## Hi there 👋
 <br>
-I'm Afifa ,learning web development bassed in Pakistan
+I'm Afifa, learning web development based in Pakistan
+I love turning design ideas into lightning-fast, accessible interface that feels effortless
+FUN FACT: 
+. I don't like coffee or tea
+
 
 <!--
 **Afifa-khan123/Afifa-khan123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
